@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرآیند تولید لبنیات ارگانیک و مزایای سلامت | مقالات آریا</title>
+    <meta name="description" content="بررسی کامل فرآیند تولید لبنیات ارگانیک از تغذیه دام تا بسته‌بندی. تفاوت محصولات ارگانیک و تأثیر آن بر سلامت">
+    <meta name="keywords" content="لبنیات ارگانیک, تولید شیر ارگانیک, محصولات لبنی سالم, دامداری ارگانیک">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #2e7d32;
+            --primary-light: #4caf50;
+            --primary-dark: #1b5e20;
+            --secondary: #8d6e63;
+            --secondary-light: #a1887f;
+            --accent: #ff9800;
+            --dark-bg: #0a0a0a;
+            --dark-surface: #1a1a1a;
+            --dark-card: #2d2d2d;
+            --text-primary: #f5f5f5;
+            --text-secondary: #b0b0b0;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .animate-active {
+            opacity: 1;
+            transform: translateY(0) translateX(0) scale(1);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--dark-surface);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            margin-right: 30px;
+            transition: var(--transition);
+        }
+
+        .logo:hover {
+            transform: translateY(-3px);
+        }
+
+        .logo-icon {
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .logo-tagline {
+            display: block;
+            font-size: 0.7rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+            margin-top: -2px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            margin-left: auto;
+            margin-right: 30px;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-primary);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+
+        .nav-menu a.active {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .nav-menu a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--primary);
+            border-radius: 2px;
+            transform: scaleX(1);
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--primary);
+            transition: var(--transition);
+            border-radius: 2px;
+        }
+
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            transition: var(--transition);
+            margin-left: 20px;
+        }
+
+        .mobile-menu-btn:hover {
+            background-color: rgba(46, 125, 50, 0.1);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 300px;
+            height: 100vh;
+            background: var(--dark-surface);
+            z-index: 1100;
+            padding: 80px 25px 30px;
+            transition: all 0.5s cubic-bezier(0.77, 0.2, 0.05, 1.0);
+            box-shadow: -5px 0 25px rgba(0, 0, 0, 0.5);
+            overflow-y: auto;
+        }
+
+        .mobile-menu.active {
+            right: 0;
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+            width: 40px;
+            height: 40px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-close:hover {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .mobile-nav {
+            list-style: none;
+            margin-top: 30px;
+        }
+
+        .mobile-nav li {
+            margin-bottom: 10px;
+        }
+
+        .mobile-nav a {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            color: var(--text-primary);
+            text-decoration: none;
+            border-radius: 10px;
+            transition: var(--transition);
+            background: var(--dark-card);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mobile-nav a::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: right 0.5s;
+        }
+
+        .mobile-nav a:hover::before {
+            right: 100%;
+        }
+
+        .mobile-nav a:hover, .mobile-nav a.active {
+            background-color: var(--primary);
+            color: var(--text-primary);
+        }
+
+        .mobile-nav i {
+            margin-left: 12px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .menu-overlay {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            z-index: 1050;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .menu-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Article Header */
+        .article-header {
+            background: var(--dark-surface);
+            padding: 80px 0 40px;
+            margin-bottom: 50px;
+        }
+
+        .article-breadcrumb {
+            margin-bottom: 20px;
+        }
+
+        .breadcrumb-link {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .breadcrumb-link:hover {
+            color: var(--primary);
+        }
+
+        .article-meta-large {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 30px 0;
+        }
+
+        .article-tag {
+            background: var(--dark-card);
+            color: var(--text-secondary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .article-tag:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Sections */
+        .section {
+            padding: 100px 0;
+        }
+
+        .article-body {
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .article-body h2 {
+            font-size: 1.8rem;
+            margin: 40px 0 20px;
+            color: var(--text-primary);
+        }
+
+        .article-body h3 {
+            font-size: 1.4rem;
+            margin: 30px 0 15px;
+            color: var(--text-primary);
+        }
+
+        .article-body p {
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+
+        .article-body img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+
+        .article-body blockquote {
+            border-right: 4px solid var(--primary);
+            padding-right: 20px;
+            margin: 30px 0;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        .article-body ul, .article-body ol {
+            margin: 20px 0;
+            padding-right: 20px;
+        }
+
+        .article-body li {
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background-color: var(--primary);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            font-size: 1.1rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: right 0.5s;
+        }
+
+        .btn:hover::before {
+            right: 100%;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .article-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid var(--dark-card);
+        }
+
+        .nav-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: var(--transition);
+            max-width: 45%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link.prev {
+            text-align: right;
+        }
+
+        .nav-link.next {
+            text-align: left;
+            margin-right: auto;
+        }
+
+        .related-articles {
+            margin-top: 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--text-primary);
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .article-card {
+            background: var(--dark-card);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .article-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .article-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .article-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .article-card:hover .article-image img {
+            transform: scale(1.1);
+        }
+
+        .article-category {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .article-content {
+            padding: 25px;
+        }
+
+        .article-title {
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .article-title a {
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1.3rem;
+        }
+
+        .article-title a:hover {
+            color: var(--primary);
+        }
+
+        .article-excerpt {
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* Simple Footer */
+        .simple-footer {
+            background-color: var(--dark-surface);
+            padding: 70px 0 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 40px;
+        }
+
+        .footer-contact h3 {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+        }
+
+        .contact-item {
+            margin-bottom: 25px;
+        }
+
+        .contact-item h4 {
+            margin-bottom: 8px;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        .contact-item p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .footer-social h3 {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            color: var(--text-primary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 55px;
+            height: 55px;
+            background: var(--dark-card);
+            border-radius: 50%;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 1.3rem;
+        }
+
+        .social-link:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 25px;
+            text-align: center;
+        }
+
+        .copyright {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .article-navigation {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-link {
+                max-width: 100%;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin-left: 15px;
+            }
+            
+            .logo {
+                margin-right: 15px;
+            }
+            
+            .article-header {
+                padding: 60px 0 30px;
+            }
+            
+            .article-meta-large {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+            
+            .section {
+                padding: 70px 0;
+            }
+            
+            .social-links {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo {
+                margin-right: 10px;
+            }
+            
+            .mobile-menu-btn {
+                margin-left: 10px;
+            }
+            
+            .article-body h2 {
+                font-size: 1.6rem;
+            }
+            
+            .article-body h3 {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="../../index.html" class="logo">
+                <i class="fas fa-seedling logo-icon"></i>
+                <div>
+                    <div class="logo-text">آریا</div>
+                    <span class="logo-tagline">طبیعت در محصولات ما</span>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="../../index.html">خانه</a></li>
+                <li><a href="../../about.html">درباره ما</a></li>
+                <li><a href="../index.html" class="active">مقالات</a></li>
+                <li><a href="../../products.html">محصولات</a></li>
+                <li><a href="../../contact.html">تماس</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <button class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav">
+            <li><a href="../../index.html"><i class="fas fa-home"></i> خانه</a></li>
+            <li><a href="../../about.html"><i class="fas fa-info-circle"></i> درباره ما</a></li>
+            <li><a href="../index.html" class="active"><i class="fas fa-newspaper"></i> مقالات</a></li>
+            <li><a href="../../products.html"><i class="fas fa-shopping-basket"></i> محصولات</a></li>
+            <li><a href="../../contact.html"><i class="fas fa-phone"></i> تماس با ما</a></li>
+        </ul>
+    </div>
+    <div class="menu-overlay"></div>
+
+    <!-- Article Header -->
+    <section class="article-header">
+        <div class="container">
+            <nav class="article-breadcrumb">
+                <a href="../../index.html" class="breadcrumb-link">خانه</a>
+                <span style="color: var(--text-secondary); margin: 0 10px;">/</span>
+                <a href="../index.html" class="breadcrumb-link">مقالات</a>
+                <span style="color: var(--text-secondary); margin: 0 10px;">/</span>
+                <span style="color: var(--primary);">تولید لبنیات ارگانیک</span>
+            </nav>
+            
+            <h1>فرآیند تولید لبنیات ارگانیک و مزایای سلامت</h1>
+            
+            <div class="article-meta-large">
+                <div class="author-info">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="نویسنده" class="author-avatar">
+                    <span>توسط دکتر سارا رضایی</span>
+                </div>
+                <time datetime="2024-01-05"><i class="far fa-calendar"></i> ۵ دی ۱۴۰۲</time>
+                <span class="reading-time"><i class="far fa-clock"></i> ۱۰ دقیقه مطالعه</span>
+                <span class="article-views"><i class="fas fa-eye"></i> ۱,۵۶۲ بازدید</span>
+            </div>
+            
+            <div class="article-tags">
+                <a href="../index.html?filter=dairy" class="article-tag">لبنیات</a>
+                <a href="../index.html?filter=organic" class="article-tag">ارگانیک</a>
+                <a href="../index.html?filter=health" class="article-tag">سلامت</a>
+                <a href="../index.html?filter=production" class="article-tag">تولید</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="section">
+        <div class="container">
+            <div class="article-body">
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="تولید لبنیات ارگانیک" loading="lazy">
+                
+                <h2>مقدمه</h2>
+                <p>تولید لبنیات ارگانیک فرآیندی کاملاً متفاوت از روش‌های متعارف است که در آن سلامت حیوان، محیط زیست و مصرف‌کننده در اولویت قرار دارد. در این مقاله به بررسی کامل این فرآیند می‌پردازیم.</p>
+                
+                <h2>اصول پایه دامداری ارگانیک</h2>
+                <p>دامداری ارگانیک بر پایه اصول خاصی استوار است:</p>
+                
+                <ul>
+                    <li>تغذیه دام با علوفه ارگانیک</li>
+                    <li>عدم استفاده از هورمون و آنتی‌بیوتیک</li>
+                    <li>رعایت حقوق حیوانات و شرایط نگهداری مناسب</li>
+                    <li>حفظ تعادل زیست‌بوم</li>
+                    <li>استفاده از روش‌های پیشگیری به جای درمان</li>
+                </ul>
+                
+                <h2>شرایط نگهداری دام</h2>
+                <p>در دامداری ارگانیک، شرایط خاصی برای نگهداری دام باید رعایت شود:</p>
+                
+                <h3>فضای زندگی</h3>
+                <p>هر رأس گاو باید حداقل ۶ متر مربع فضای آزاد در اختیار داشته باشد. همچنین دسترسی به چراگاه طبیعی الزامی است.</p>
+                
+                <h3>تغذیه</h3>
+                <p>حداقل ۶۰% غذای دام باید از چراگاه ارگانیک تأمین شود. استفاده از کنسانتره و مکمل‌های شیمیایی ممنوع است.</p>
+                
+                <blockquote>
+                    <p>گاوهای ارگانیک به طور متوسط ۱۲۰ روز در سال در چراگاه آزاد هستند که این امر تأثیر مستقیمی بر کیفیت شیر تولیدی دارد.</p>
+                </blockquote>
+                
+                <h2>فرآیند تولید شیر ارگانیک</h2>
+                <p>مراحل تولید شیر ارگانیک:</p>
+                
+                <ol>
+                    <li><strong>دوشش طبیعی:</strong> استفاده از سیستم‌های دوشش کم‌استرس</li>
+                    <li><strong>سرد کردن سریع:</strong> شیر بلافاصله پس از دوشش تا ۴ درجه سرد می‌شود</li>
+                    <li><strong>حمل و نقل:</strong> استفاده از تانکرهای استیل ضدزنگ</li>
+                    <li><strong>پاستوریزاسیون:</strong> در دمای ۷۲ درجه به مدت ۱۵ ثانیه</li>
+                </ol>
+                
+                <h2>تفاوت‌های شیر ارگانیک و معمولی</h2>
+                
+                <h3>ترکیبات غذایی</h3>
+                <p>شیر ارگانیک حاوی:</p>
+                <ul>
+                    <li>اسیدهای چرب امگا-۳ بیشتر (۵۰% بیشتر)</li>
+                    <li>ویتامین E بالاتر (۷۵% بیشتر)</li>
+                    <li>بتاکاروتن بیشتر</li>
+                    <li>آنتی‌اکسیدان‌های قوی‌تر</li>
+                </ul>
+                
+                <h3>عدم وجود残留</h3>
+                <p>شیر ارگانیک فاقد:</p>
+                <ul>
+                    <li>هورمون‌های رشد</li>
+                    <li>آنتی‌بیوتیک‌ها</li>
+                    <li>آفت‌کش‌ها</li>
+                    <li>سموم دفع آفات</li>
+                </ul>
+                
+                <img src="https://images.unsplash.com/photo-1566476428745-8957a6f6f8f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="شیر ارگانیک" loading="lazy">
+                
+                <h2>تولید محصولات لبنی ارگانیک</h2>
+                
+                <h3>ماست ارگانیک</h3>
+                <p>تولید ماست ارگانیک با استفاده از کشت‌های زنده و طبیعی، بدون افزودنی‌های شیمیایی انجام می‌شود.</p>
+                
+                <h3>پنیر ارگانیک</h3>
+                <p>پنیر ارگانیک با آنزیم‌های طبیعی و زمان رسیدن طولانی‌تر تولید می‌شود که باعث طعم غنی‌تر و بافت بهتر می‌شود.</p>
+                
+                <h3>کره ارگانیک</h3>
+                <p>کره ارگانیک از خامه شیر ارگانیک و بدون استفاده از امولسیفایرهای شیمیایی تولید می‌شود.</p>
+                
+                <h2>مزایای سلامت لبنیات ارگانیک</h2>
+                
+                <h3>برای کودکان</h3>
+                <p>کاهش خطر آلرژی و حساسیت، رشد بهتر استخوان‌ها و دندان‌ها</p>
+                
+                <h3>برای بزرگسالان</h3>
+                <p>کاهش خطر بیماری‌های قلبی-عروقی، بهبود سلامت گوارش</p>
+                
+                <h3>برای محیط زیست</h3>
+                <p>کاهش آلودگی آب و خاک، حفظ تنوع زیستی</p>
+                
+                <h2>چالش‌های تولید لبنیات ارگانیک</h2>
+                <p>تولیدکنندگان با چالش‌های متعددی روبرو هستند:</p>
+                
+                <ul>
+                    <li>هزینه تولید بالاتر (۳۰-۴۰% بیشتر)</li>
+                    <li>بازدهی کمتر در هکتار</li>
+                    <li>نیاز به دانش فنی تخصصی</li>
+                    <li>فرآیند صدور گواهی پیچیده</li>
+                </ul>
+                
+                <h2>جدول مقایسه‌ای</h2>
+                <div style="overflow-x: auto; margin: 30px 0;">
+                    <table style="width: 100%; border-collapse: collapse; background: var(--dark-card); border-radius: 10px; overflow: hidden;">
+                        <thead>
+                            <tr style="background: var(--primary); color: white;">
+                                <th style="padding: 15px; text-align: right;">ویژگی</th>
+                                <th style="padding: 15px; text-align: center;">لبنیات ارگانیک</th>
+                                <th style="padding: 15px; text-align: center;">لبنیات معمولی</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--dark-surface);">
+                                <td style="padding: 12px 15px;">اسیدهای چرب امگا-۳</td>
+                                <td style="padding: 12px 15px; text-align: center; color: var(--primary);">بالا</td>
+                                <td style="padding: 12px 15px; text-align: center;">پایین</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--dark-surface);">
+                                <td style="padding: 12px 15px;">ویتامین E</td>
+                                <td style="padding: 12px 15px; text-align: center; color: var(--primary);">۷۵% بیشتر</td>
+                                <td style="padding: 12px 15px; text-align: center;">معمولی</td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--dark-surface);">
+                                <td style="padding: 12px 15px;">هورمون‌های رشد</td>
+                                <td style="padding: 12px 15px; text-align: center; color: var(--primary);">عدم وجود</td>
+                                <td style="padding: 12px 15px; text-align: center;">ممکن است وجود داشته باشد</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 12px 15px;">آفت‌کش‌ها</td>
+                                <td style="padding: 12px 15px; text-align: center; color: var(--primary);">عدم وجود</td>
+                                <td style="padding: 12px 15px; text-align: center;">ممکن است وجود داشته باشد</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <h2>نتیجه‌گیری</h2>
+                <p>تولید لبنیات ارگانیک اگرچه چالش‌های زیادی دارد، اما مزایای آن برای سلامت انسان و محیط زیست غیرقابل انکار است. با افزایش آگاهی مصرف‌کنندگان، تقاضا برای این محصولات در حال رشد است و آینده روشنی برای این صنعت متصور است.</p>
+            </div>
+            
+            <div class="article-actions" style="display: flex; gap: 15px; margin: 40px 0;">
+                <button class="btn" onclick="shareArticle('تولید لبنیات ارگانیک', window.location.href)">
+                    <i class="fas fa-share"></i> اشتراک گذاری
+                </button>
+                <button class="btn btn-outline" onclick="addToReadingList('organic-dairy-production', 'تولید لبنیات ارگانیک')">
+                    <i class="fas fa-bookmark"></i> ذخیره برای بعد
+                </button>
+            </div>
+            
+            <div class="article-navigation">
+                <a href="iranian-pistachio-types.html" class="nav-link next">
+                    <i class="fas fa-chevron-right"></i>
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary);">مقاله بعدی</span>
+                        <div>انواع پسته ایرانی</div>
+                    </div>
+                </a>
+                
+                <a href="dried-fruit-storage.html" class="nav-link prev">
+                    <div>
+                        <span style="font-size: 0.9rem; color: var(--text-secondary);">مقاله قبلی</span>
+                        <div>نگهداری خشکبار</div>
+                    </div>
+                    <i class="fas fa-chevron-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="section" style="background-color: var(--dark-surface);">
+        <div class="container">
+            <div class="section-title">
+                <h2>مقالات مرتبط</h2>
+            </div>
+            
+            <div class="related-grid">
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1566476428745-8957a6f6f8f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="نگهداری لبنیات" loading="lazy">
+                        <span class="article-category">لبنیات</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">
+                            <a href="dairy-preservation.html">روش‌های افزایش ماندگاری لبنیات</a>
+                        </h3>
+                        <p class="article-excerpt">آموزش روش‌های مدرن برای حفظ تازگی محصولات لبنی.</p>
+                    </div>
+                </article>
+                
+                <article class="article-card">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="پسته ارگانیک" loading="lazy">
+                        <span class="article-category">پسته</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">
+                            <a href="pistachio-cultivation.html">کاشت پسته ارگانیک</a>
+                        </h3>
+                        <p class="article-excerpt">آموزش کامل مراحل کاشت پسته به روش ارگانیک.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <footer class="simple-footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-contact">
+                    <h3>ارتباط با ما</h3>
+                    <div class="contact-item">
+                        <h4>آدرس</h4>
+                        <p>رفسنجان، بلوار امام رضا، پلاک ۱۲۳</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>تلفن</h4>
+                        <p>۰۳۴-۳۴۵۶۷۸۹۰</p>
+                        <p>۰۹۱۳۴۵۶۷۸۹</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4>ایمیل</h4>
+                        <p>info@ariaorganic.com</p>
+                    </div>
+                </div>
+                
+                <div class="footer-social">
+                    <h3>ما را دنبال کنید</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© ۱۴۰۲ کلیه حقوق برای گروه آریا محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const mobileMenuClose = document.querySelector('.mobile-menu-close');
+        const menuOverlay = document.querySelector('.menu-overlay');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('active');
+            menuOverlay.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        mobileMenuClose.addEventListener('click', toggleMobileMenu);
+        menuOverlay.addEventListener('click', toggleMobileMenu);
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.mobile-nav a').forEach(link => {
+            link.addEventListener('click', toggleMobileMenu);
+        });
+
+        // Scroll Animation Functionality
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.animate-fade-in-up');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('animate-active');
+                }
+            });
+        }
+
+        // Initialize animations on load
+        window.addEventListener('load', function() {
+            animateOnScroll();
+        });
+
+        // Scroll event listener for animations
+        window.addEventListener('scroll', animateOnScroll);
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Share article functionality
+        function shareArticle(title, url) {
+            if (navigator.share) {
+                navigator.share({
+                    title: title,
+                    url: url
+                }).then(() => {
+                    console.log('مقاله با موفقیت به اشتراک گذاشته شد');
+                }).catch(console.error);
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                const shareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(url)}`;
+                window.open(shareUrl, '_blank', 'width=600,height=400');
+            }
+        }
+
+        // Add to reading list
+        function addToReadingList(articleId, articleTitle) {
+            let readingList = JSON.parse(localStorage.getItem('readingList') || '[]');
+            
+            if (!readingList.find(item => item.id === articleId)) {
+                readingList.push({
+                    id: articleId,
+                    title: articleTitle,
+                    addedAt: new Date().toISOString()
+                });
+                
+                localStorage.setItem('readingList', JSON.stringify(readingList));
+                showToast('مقاله به لیست خواندن اضافه شد');
+            } else {
+                showToast('این مقاله قبلاً اضافه شده است');
+            }
+        }
+
+        // Show toast notification
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast-notification';
+            toast.style.cssText = `
+                position: fixed;
+                bottom: 20px;
+                left: 20px;
+                background: var(--primary);
+                color: white;
+                padding: 15px 25px;
+                border-radius: 10px;
+                z-index: 10000;
+                animation: slideIn 0.3s ease;
+            `;
+            
+            toast.textContent = message;
+            document.body.appendChild(toast);
+            
+            setTimeout(() => {
+                toast.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => {
+                    document.body.removeChild(toast);
+                }, 300);
+            }, 3000);
+        }
+
+        // Add CSS for animations
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(-100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(-100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Create reading progress bar
+        const progressBar = document.createElement('div');
+        progressBar.className = 'reading-progress-bar';
+        progressBar.style.cssText = `
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(to left, var(--primary), var(--accent));
+            z-index: 9999;
+            transition: width 0.1s;
+        `;
+        
+        document.body.appendChild(progressBar);
+        
+        window.addEventListener('scroll', () => {
+            const articleBody = document.querySelector('.article-body');
+            if (!articleBody) return;
+            
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight;
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollPercent = (scrollTop / (documentHeight - windowHeight)) * 100;
+            
+            progressBar.style.width = scrollPercent + '%';
+        });
+    </script>
+</body>
+</html>
